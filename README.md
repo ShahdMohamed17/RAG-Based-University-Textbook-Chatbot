@@ -5,4 +5,4 @@ Chatbot that answers questions about a textbook chapter (LangChain, Sentence Tra
 Open rag_textbook_chatbot.ipynb in Google Colab, choose a T4 GPU, Run all, open the gradio.live link and upload the chapter PDF.
 
 ## Files
-Notebook (source code), chapter PDF, report.docx (pipeline and evaluation), screenshot.
+Notebook (source code), chapter PDF, report.pdf (pipeline and evaluation), screenshot.
